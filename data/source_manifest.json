@@ -1,0 +1,62 @@
+[
+  {
+    "file": "AI_posting.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/ai-tracker/b4c8b821c786ff2b2f567a96651da83ec8f549aa/AI_posting.csv",
+    "sha256": "36b74436d77e8efbc4c86707c8834a295d3156bc4b93ce41ad33449d584194bc",
+    "bytes": 803547
+  },
+  {
+    "file": "aggregate_job_postings_AU.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/AU/aggregate_job_postings_AU.csv",
+    "sha256": "4d9f2958e5a81a674972846f9432b2e2a69e58dd5e774c33b52e8e9e3f505de7",
+    "bytes": 207596
+  },
+  {
+    "file": "aggregate_job_postings_CA.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/CA/aggregate_job_postings_CA.csv",
+    "sha256": "27da247f736bb97c040625e2c6e6feb9ed37ca68c23b998edc9fafc681226ad0",
+    "bytes": 206663
+  },
+  {
+    "file": "aggregate_job_postings_DE.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/DE/aggregate_job_postings_DE.csv",
+    "sha256": "9ac703dac2e19e914bdac26a5de0b3532906ca7c44fa1d27abf05c618e76f442",
+    "bytes": 207262
+  },
+  {
+    "file": "aggregate_job_postings_FR.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/FR/aggregate_job_postings_FR.csv",
+    "sha256": "e169a63495d773b77a434767982097d8239b0dcfe9f0bf9667d188f20ae1ca8c",
+    "bytes": 206215
+  },
+  {
+    "file": "aggregate_job_postings_GB.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/GB/aggregate_job_postings_GB.csv",
+    "sha256": "c1392cac57bd6ea600142281510088b4cb8af2e7d99b2eba41f7efcccef05a20",
+    "bytes": 203747
+  },
+  {
+    "file": "aggregate_job_postings_IE.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/IE/aggregate_job_postings_IE.csv",
+    "sha256": "15cd52344a83919fb31e77993438120d95ab9c7914f72159f0e43db016a711d6",
+    "bytes": 206894
+  },
+  {
+    "file": "aggregate_job_postings_IT.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/IT/aggregate_job_postings_IT.csv",
+    "sha256": "6a60f0621beecb318d6791bb5b7f4b63caaea3f3950c42c3343f4b3b37773db5",
+    "bytes": 206991
+  },
+  {
+    "file": "aggregate_job_postings_NL.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/NL/aggregate_job_postings_NL.csv",
+    "sha256": "f4479ea94a6804fbf70358c35abfb734240ff48d277e1e010009c0cfe376ce20",
+    "bytes": 206955
+  },
+  {
+    "file": "aggregate_job_postings_US.csv",
+    "url": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/783e77fd9dde68e3144043dbc051fd327e05fe4c/US/aggregate_job_postings_US.csv",
+    "sha256": "ead8d15efb4aed2e775d2e53114a3a9ac5b809c3711dbc08e2ea92947bf6fc0b",
+    "bytes": 207265
+  }
+]

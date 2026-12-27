@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.mpl-cache/
+.raw_cache/
+.DS_Store

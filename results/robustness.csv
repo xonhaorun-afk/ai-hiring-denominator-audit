@@ -1,0 +1,33 @@
+horizon,measure,countries,proxy_positive,median_proxy_growth_pct,min_proxy_growth_pct,max_proxy_growth_pct,share_rising
+Primary year-on-year,ai_proxy_growth_pct,9,9,44.0216657000,22.3208129047,194.8451011090,9
+Primary year-on-year,ai_proxy_growth_sa_pct,9,9,44.6541593526,22.2849066780,194.9772144626,9
+Primary year-on-year,ai_proxy_growth_avg_daily_pct,9,9,44.0342531688,22.3099632779,194.8809402543,9
+Primary year-on-year,ai_proxy_growth_avg_daily_sa_pct,9,9,44.6662739088,22.2746733528,194.8917319245,9
+Two-year horizon,ai_proxy_growth_pct,9,9,125.6825168428,47.3106378127,571.8173325966,9
+Two-year horizon,ai_proxy_growth_sa_pct,9,9,125.7631985408,47.1559959361,571.7793856375,9
+Two-year horizon,ai_proxy_growth_avg_daily_pct,9,9,125.6499883989,47.3300266253,571.7886061452,9
+Two-year horizon,ai_proxy_growth_avg_daily_sa_pct,9,9,125.7137768741,47.1745344364,571.7440732696,9
+ChatGPT launch-month anchor,ai_proxy_growth_pct,9,9,97.0683694261,6.7200020203,521.0530212811,9
+ChatGPT launch-month anchor,ai_proxy_growth_sa_pct,9,9,93.6030475676,6.7220220266,520.7273669076,9
+ChatGPT launch-month anchor,ai_proxy_growth_avg_daily_pct,9,9,97.0220658005,6.7605702875,520.9511573711,9
+ChatGPT launch-month anchor,ai_proxy_growth_avg_daily_sa_pct,9,9,93.5950054510,6.7637264853,520.6846358378,9
+Pre-launch comparison,ai_proxy_growth_pct,9,5,2.3957446818,-22.7548671733,16.7179146050,0
+Pre-launch comparison,ai_proxy_growth_sa_pct,9,5,2.9989112387,-22.7644761057,15.8752449261,0
+Pre-launch comparison,ai_proxy_growth_avg_daily_pct,9,5,2.4206701041,-22.7551998657,16.6749843277,0
+Pre-launch comparison,ai_proxy_growth_avg_daily_sa_pct,9,5,3.0247038665,-22.7828349685,15.8317282653,0
+Pandemic recovery comparison,ai_proxy_growth_pct,9,9,132.2926406884,56.7257439981,178.1129832905,7
+Pandemic recovery comparison,ai_proxy_growth_sa_pct,9,9,132.6653343394,52.9449924685,175.6362138324,7
+Pandemic recovery comparison,ai_proxy_growth_avg_daily_pct,9,9,132.2517051511,56.7959496931,178.1320872567,7
+Pandemic recovery comparison,ai_proxy_growth_avg_daily_sa_pct,9,9,132.5966570506,52.9832863479,175.6830273735,7
+Endpoint shift -0 months,ai_proxy_growth_pct,9,9,44.0216657000,22.3208129047,194.8451011090,9
+Endpoint shift -1 months,ai_proxy_growth_pct,9,9,45.7015760870,31.1212176313,237.1378947284,9
+Endpoint shift -2 months,ai_proxy_growth_pct,9,9,46.6482168652,29.0562459541,236.6528135498,9
+Primary excluding AU,ai_proxy_growth_pct,8,8,47.9495236889,22.3208129047,194.8451011090,8
+Primary excluding CA,ai_proxy_growth_pct,8,8,41.6844188850,22.3208129047,98.2675801453,8
+Primary excluding DE,ai_proxy_growth_pct,8,8,41.6844188850,22.3208129047,194.8451011090,8
+Primary excluding FR,ai_proxy_growth_pct,8,8,50.2867705038,22.3208129047,194.8451011090,8
+Primary excluding GB,ai_proxy_growth_pct,8,8,41.6844188850,22.3208129047,194.8451011090,8
+Primary excluding IE,ai_proxy_growth_pct,8,8,50.2867705038,22.3208129047,194.8451011090,8
+Primary excluding IT,ai_proxy_growth_pct,8,8,50.2867705038,33.4670283164,194.8451011090,8
+Primary excluding NL,ai_proxy_growth_pct,8,8,50.2867705038,22.3208129047,194.8451011090,8
+Primary excluding US,ai_proxy_growth_pct,8,8,41.6844188850,22.3208129047,194.8451011090,8
